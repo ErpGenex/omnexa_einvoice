@@ -175,6 +175,7 @@ doc_events = {
 		"on_submit": [
 			"omnexa_einvoice.e_invoice_hooks.sales_invoice_on_submit",
 			"omnexa_einvoice.international_tax_hooks.sales_invoice_international_tax_on_submit",
+			"omnexa_einvoice.zatca.hooks.sales_invoice_zatca_on_submit",
 		]},
 	"POS Invoice": {
 		"on_submit": "omnexa_einvoice.e_invoice_hooks.pos_invoice_on_submit"}

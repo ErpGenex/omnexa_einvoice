@@ -113,10 +113,14 @@ def settings_to_seller_dict(settings: frappe._dict) -> dict[str, Any]:
 		"name": settings.organization_name,
 		"name_ar": settings.organization_name_ar,
 		"vat_registration": settings.vat_registration_number,
+		"registration_number": settings.get("egs_serial_number")
+		or settings.get("registration_number")
+		or "",
 		"street": settings.street,
 		"building": settings.building_number,
+		"building_number": settings.building_number,
 		"city": settings.city,
 		"district": settings.district,
 		"postal_code": settings.postal_code,
-		"country": settings.country_code or "SA"
+		"country": settings.country_code or "SA",
 	}

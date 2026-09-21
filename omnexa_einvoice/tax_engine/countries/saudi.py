@@ -23,7 +23,13 @@ def dispatch_zatca_for_sales_invoice(
 	phase: str = "phase1",
 	document_type: str | None = None,
 ) -> dict[str, Any]:
-	"""Run ZATCA for a Sales Invoice on a Saudi branch (no Sales Invoice hooks)."""
+	"""Run ZATCA for a Sales Invoice on a Saudi branch (PharmaClick invoice link)."""
+	from omnexa_einvoice.zatca.sales_invoice_mapper import (
+		attach_sales_invoice_document,
+		build_document_from_sales_invoice,
+		resolve_zatca_document_type,
+	)
+
 	company = doc.company
 	if branch:
 		from omnexa_einvoice.zatca.branch_settings import branch_has_zatca
@@ -35,8 +41,7 @@ def dispatch_zatca_for_sales_invoice(
 			)
 	else:
 		settings_name = frappe.db.get_value(
-			"ZATCA Company Settings", {"company": company, "enabled": 1
-	}, "name"
+			"ZATCA Company Settings", {"company": company, "enabled": 1}, "name"
 		)
 		if not settings_name:
 			frappe.throw(
@@ -46,14 +51,17 @@ def dispatch_zatca_for_sales_invoice(
 				title=_("ZATCA"),
 			)
 
-	doc_type = document_type or DOCUMENT_TAX_INVOICE
+	doc_type = document_type or resolve_zatca_document_type(doc)
+	mapped = build_document_from_sales_invoice(doc, document_type=doc_type)
 	payload = {
 		"reference_name": doc.name,
 		"document_type": doc_type,
 		"phase": phase,
 		"company": company,
-		"branch": branch
+		"branch": branch or mapped.get("branch"),
+		"document": mapped,
 	}
+	payload = attach_sales_invoice_document(payload)
 	if phase == "phase1":
 		return run_phase1(payload)
 	if phase == "phase2":

@@ -48,6 +48,9 @@ def validate_zatca_payload(payload: dict[str, Any]) -> dict[str, str]:
 
 def process_zatca_hub_request(payload: dict[str, Any]) -> IntegrationResult:
 	"""Called from ``SaudiZatcaAdapter.process`` only."""
+	from omnexa_einvoice.zatca.sales_invoice_mapper import attach_sales_invoice_document
+
+	payload = attach_sales_invoice_document(dict(payload or {}))
 	meta = validate_zatca_payload(payload)
 	reference = meta["reference"]
 	document_type = meta["document_type"]

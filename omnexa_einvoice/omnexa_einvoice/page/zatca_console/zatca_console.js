@@ -11,7 +11,11 @@ frappe.pages["zatca-console"].on_page_load = function (wrapper) {
 	const $main = $(wrapper).find(".layout-main-section");
 	$main.html(`
 		<div class="zatca-console padding">
-			<p class="text-muted">${__("Saudi ZATCA e-invoicing — Phase 1 local generation and Phase 2 API clearance/reporting.")}</p>
+			<p class="text-muted">${__("Saudi ZATCA e-invoicing — links Sales Invoice lines to UBL (PharmaClick pattern), Phase 1 local + Phase 2 API.")}</p>
+			<div class="form-group">
+				<label>${__("Sales Invoice")}</label>
+				<div class="zatca-si-link"></div>
+			</div>
 			<div class="form-group">
 				<label>${__("Reference")}</label>
 				<input type="text" class="form-control" id="zatca-ref" placeholder="SI-0001" />
@@ -23,8 +27,10 @@ frappe.pages["zatca-console"].on_page_load = function (wrapper) {
 			<div class="form-group">
 				<label>${__("Document type")}</label>
 				<select class="form-control" id="zatca-doctype">
+					<option value="">${__("Auto from invoice")}</option>
 					<option value="tax_invoice">tax_invoice</option>
 					<option value="simplified_invoice">simplified_invoice</option>
+					<option value="credit_note">credit_note</option>
 				</select>
 			</div>
 			<button class="btn btn-primary" id="zatca-run-phase1">${__("Run Phase 1")}</button>
@@ -33,12 +39,33 @@ frappe.pages["zatca-console"].on_page_load = function (wrapper) {
 		</div>
 	`);
 
+	const si_control = frappe.ui.form.make_control({
+		parent: $main.find(".zatca-si-link"),
+		df: {
+			fieldtype: "Link",
+			options: "Sales Invoice",
+			fieldname: "sales_invoice",
+			placeholder: __("Select Sales Invoice"),
+			change() {
+				const v = si_control.get_value();
+				if (v) {
+					$("#zatca-ref").val(v);
+					frappe.db.get_value("Sales Invoice", v, ["company", "branch"], (r) => {
+						if (r && r.company) $("#zatca-company").val(r.company);
+					});
+				}
+			},
+		},
+		render_input: true,
+	});
+
 	function runZatca(phase) {
+		const docType = $("#zatca-doctype").val() || undefined;
 		frappe.call({
 			method: "omnexa_einvoice.zatca.submission.process_zatca_invoice",
 			args: {
 				reference_name: $("#zatca-ref").val(),
-				document_type: $("#zatca-doctype").val(),
+				document_type: docType || "tax_invoice",
 				phase,
 				company: $("#zatca-company").val() || frappe.defaults.get_default("company"),
 			},

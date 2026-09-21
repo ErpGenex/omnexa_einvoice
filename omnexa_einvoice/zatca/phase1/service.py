@@ -58,18 +58,24 @@ def _resolve_settings(payload: dict[str, Any]):
 
 
 def _build_document_payload(payload: dict[str, Any], settings, seller: dict) -> dict[str, Any]:
+	from omnexa_einvoice.zatca.sales_invoice_mapper import attach_sales_invoice_document
+
+	payload = attach_sales_invoice_document(payload)
 	document_type = (payload.get("document_type") or DOCUMENT_TAX_INVOICE).strip().lower()
 	doc = payload.get("document") or {}
 	if doc.get("lines"):
 		return {
 			"uuid": doc.get("uuid"),
-			"document_type": document_type,
-			"reference_name": payload.get("reference_name"),
+			"document_type": document_type or doc.get("document_type") or DOCUMENT_TAX_INVOICE,
+			"reference_name": payload.get("reference_name") or doc.get("reference_name"),
 			"issue_datetime": doc.get("issue_datetime"),
 			"currency": doc.get("currency") or "SAR",
+			"buyer": doc.get("buyer"),
+			"delivery_date": doc.get("delivery_date"),
+			"payment_means_code": doc.get("payment_means_code") or "10",
 			"lines": doc.get("lines"),
-			"totals": doc.get("totals")
-	}
+			"totals": doc.get("totals"),
+		}
 	return build_invoice_payload(
 		document_type,
 		company=settings.company or payload.get("company") or "",
@@ -99,7 +105,7 @@ def run_phase1(payload: dict[str, Any]) -> dict[str, Any]:
 		certificate = ""
 
 	inv = _build_document_payload(payload, settings, seller)
-	buyer = (payload.get("document") or {}).get("buyer")
+	buyer = inv.get("buyer") or (payload.get("document") or {}).get("buyer")
 	xml_text, inv_uuid = build_ubl_invoice_xml(inv, icv=icv, previous_hash=pih, seller=seller, buyer=buyer)
 
 	if private_key and certificate:
