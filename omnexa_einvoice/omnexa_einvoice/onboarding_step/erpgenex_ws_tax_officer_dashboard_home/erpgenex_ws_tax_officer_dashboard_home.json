@@ -1,0 +1,21 @@
+{
+ "action": "Go to Page",
+ "action_label": "Open workspace",
+ "creation": "2026-12-05 20:17:49.761402",
+ "description": "Return here for shortcuts, charts, and lists for **Tax Officer Dashboard**.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-12-05 20:33:23.239907",
+ "modified_by": "Administrator",
+ "name": "ERPGENEX-WS-tax_officer_dashboard-home",
+ "owner": "Administrator",
+ "path": "Workspaces/Tax Officer Dashboard",
+ "show_form_tour": 0,
+ "show_full_form": 0,
+ "title": "Explore this workspace",
+ "validate_action": 1
+}
