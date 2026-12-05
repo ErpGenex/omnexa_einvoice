@@ -26,10 +26,11 @@ frappe.pages["einvoice-tax-officer"].on_page_load = function (wrapper) {
 	`);
 	$(page.body).append($body);
 
-	function mkControl(field, df, parent) {
+	function mkControl(field, df) {
 		return frappe.ui.form.make_control({
-			parent: parent || $body.find(`[data-field="${field}"]`),
-			df: Object.assign({ fieldname: field, render_input: true }, df),
+			parent: $body.find(`[data-field="${field}"]`),
+			df: Object.assign({ fieldname: field }, df),
+			render_input: true,
 		});
 	}
 
@@ -40,6 +41,10 @@ frappe.pages["einvoice-tax-officer"].on_page_load = function (wrapper) {
 	const branch = mkControl("branch", { label: __("Branch"), fieldtype: "Link", options: "Branch" });
 	const fromDate = mkControl("from_date", { label: __("From Date"), fieldtype: "Date" });
 	const toDate = mkControl("to_date", { label: __("To Date"), fieldtype: "Date" });
+
+	function slug(dt) {
+		return String(dt || "").toLowerCase().replace(/ /g, "-");
+	}
 
 	function table(title, rows, columns, emptyMsg) {
 		if (!rows || !rows.length) {
@@ -53,7 +58,8 @@ frappe.pages["einvoice-tax-officer"].on_page_load = function (wrapper) {
 					columns
 						.map((c) => {
 							let v = r[c.field];
-							if (c.link) v = `<a href="/app/${c.link}/${encodeURIComponent(v || "")}">${frappe.utils.escape_html(String(v || ""))}</a>`;
+							const route = c.route || (c.route_dt && r[c.route_dt] ? slug(r[c.route_dt]) : null);
+							if (route && v) v = `<a href="/app/${route}/${encodeURIComponent(v)}">${frappe.utils.escape_html(String(v))}</a>`;
 							else v = frappe.utils.escape_html(String(v ?? ""));
 							return `<td>${v}</td>`;
 						})
@@ -77,7 +83,7 @@ frappe.pages["einvoice-tax-officer"].on_page_load = function (wrapper) {
 		});
 
 		const subCols = [
-			{ label: __("Reference"), field: "reference_name", link: "Form" },
+			{ label: __("Reference"), field: "reference_name", route_dt: "reference_doctype" },
 			{ label: __("Type"), field: "submission_kind" },
 			{ label: __("Status"), field: "status" },
 			{ label: __("Adapter"), field: "adapter_name" },
@@ -87,19 +93,19 @@ frappe.pages["einvoice-tax-officer"].on_page_load = function (wrapper) {
 			table(__("Recent Submissions"), d.recent_submissions, subCols, __("No submissions yet."))
 		);
 
-		const invCols = [
-			{ label: __("Invoice"), field: "name", link: "Form" },
+		const invCols = (route) => [
+			{ label: __("Invoice"), field: "name", route: route },
 			{ label: __("Company"), field: "company" },
 			{ label: __("Date"), field: "posting_date" },
 			{ label: __("Total"), field: "grand_total" },
 		];
 		$body.find('[data-field="missing"]').html(
-			table(__("Sales — Missing Submission"), d.missing_sales, invCols, __("All covered.")) +
-				table(__("Purchases — Missing Submission"), d.missing_purchases, invCols, __("All covered."))
+			table(__("Sales — Missing Submission"), d.missing_sales, invCols("sales-invoice"), __("All covered.")) +
+				table(__("Purchases — Missing Submission"), d.missing_purchases, invCols("purchase-invoice"), __("All covered."))
 		);
 
 		const failCols = [
-			{ label: __("Submission"), field: "name", link: "Form" },
+			{ label: __("Submission"), field: "name", route: "e-invoice-submission" },
 			{ label: __("Reference"), field: "reference_name" },
 			{ label: __("Error"), field: "eta_error_code" },
 			{ label: __("Message"), field: "integration_message" },
