@@ -1,0 +1,13 @@
+{
+	"doctype": "Page",
+	"module": "Omnexa Einvoice",
+	"name": "einvoice-tax-officer",
+	"page_name": "einvoice-tax-officer",
+	"standard": "Yes",
+	"title": "Tax Officer Dashboard",
+	"icon": "tax",
+	"roles": [
+		{"role": "System Manager"},
+		{"role": "Tax Officer"}
+	]
+}

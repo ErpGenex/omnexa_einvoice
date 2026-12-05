@@ -178,7 +178,9 @@ doc_events = {
 			"omnexa_einvoice.zatca.hooks.sales_invoice_zatca_on_submit",
 		]},
 	"POS Invoice": {
-		"on_submit": "omnexa_einvoice.e_invoice_hooks.pos_invoice_on_submit"}
+		"on_submit": "omnexa_einvoice.e_invoice_hooks.pos_invoice_on_submit"},
+	"Purchase Invoice": {
+		"on_submit": "omnexa_einvoice.e_invoice_hooks.purchase_invoice_on_submit"}
 	}
 
 # Scheduled Tasks

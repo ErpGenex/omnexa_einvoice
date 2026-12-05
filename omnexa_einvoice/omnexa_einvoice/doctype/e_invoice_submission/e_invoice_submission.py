@@ -103,8 +103,11 @@ class EInvoiceSubmission(Document):
 			return
 		if self.submission_kind == "E-Receipt" and self.reference_doctype not in ("POS Invoice", "Sales Invoice"):
 			frappe.throw(_("E-Receipt must reference POS Invoice/Sales Invoice."), title=_("Reference"))
-		if self.submission_kind == "E-Invoice" and self.reference_doctype != "Sales Invoice":
-			frappe.throw(_("E-Invoice must reference Sales Invoice."), title=_("Reference"))
+		if self.submission_kind == "E-Invoice" and self.reference_doctype not in (
+			"Sales Invoice",
+			"Purchase Invoice",
+		):
+			frappe.throw(_("E-Invoice must reference Sales Invoice or Purchase Invoice."), title=_("Reference"))
 
 	def _normalize_submission_kind(self):
 		if self.submission_kind:
@@ -213,8 +216,8 @@ class EInvoiceSubmission(Document):
 
 @frappe.whitelist()
 def ensure_submission_for_document(doctype: str, docname: str):
-	if doctype not in ("Sales Invoice", "POS Invoice"):
-		frappe.throw(_("Only Sales Invoice and POS Invoice are supported."))
+	if doctype not in ("Sales Invoice", "POS Invoice", "Purchase Invoice"):
+		frappe.throw(_("Only Sales Invoice, Purchase Invoice and POS Invoice are supported."))
 	if doctype == "POS Invoice" and not frappe.db.exists("DocType", "POS Invoice"):
 		frappe.throw(_("POS Invoice DocType is not installed on this site."))
 	doc = frappe.get_doc(doctype, docname)
@@ -241,6 +244,8 @@ def ensure_submission_for_document(doctype: str, docname: str):
 
 			frappe.throw(eta_billing_type_required_message(), title=_("ETA"))
 		kind = resolve_submission_kind_for_sales_invoice(doc)
+	elif doctype == "Purchase Invoice":
+		kind = "E-Invoice"
 	existing = frappe.db.get_value(
 		"E Invoice Submission",
 		{"reference_doctype": doctype, "reference_name": docname, "operation": "submit"

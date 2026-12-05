@@ -61,3 +61,23 @@ def pos_invoice_on_submit(doc, method=None) -> None:
 	if doc.doctype != "POS Invoice":
 		return
 	ensure_submission_for_document("POS Invoice", doc.name)
+
+
+def purchase_invoice_on_submit(doc, method=None) -> None:
+	"""Auto-create E Invoice Submission for Purchase Invoice on Egypt branches.
+
+	Non-Egypt branches are skipped silently — purchase e-invoicing coverage
+	is tracked by the E-Invoice Coverage report, not blocked at submit.
+	"""
+	if doc.doctype != "Purchase Invoice":
+		return
+	if not frappe.db.exists("DocType", "Purchase Invoice"):
+		return
+	branch = resolve_branch_for_document(doc)
+	if not branch:
+		return
+	from omnexa_einvoice.tax_engine.router import is_egypt_branch
+
+	if not is_egypt_branch(branch):
+		return
+	ensure_submission_for_document("Purchase Invoice", doc.name)
