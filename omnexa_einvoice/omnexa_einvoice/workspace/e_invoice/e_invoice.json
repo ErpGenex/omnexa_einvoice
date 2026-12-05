@@ -1,0 +1,1044 @@
+{
+ "charts": [
+  {
+   "chart_name": "E-Invoice \u00b7 E Invoice Submission Trend",
+   "label": "E-Invoice \u00b7 E Invoice Submission Trend"
+  },
+  {
+   "chart_name": "E-Invoice \u00b7 E Invoice Submission Vol",
+   "label": "E-Invoice \u00b7 E Invoice Submission Vol"
+  }
+ ],
+ "content": "[{\"id\":\"erpgenex-onboarding\",\"type\":\"onboarding\",\"data\":{\"onboarding_name\":\"ERPGENEX \\u2014 E-Invoice\",\"col\":12}},{\"id\":\"ei-title\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>E-Invoice</b></span>\",\"col\":12}},{\"id\":\"ei-sec-0\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcca Dashboards & consoles</b></span>\",\"col\":12}},{\"id\":\"ei-lnk-0\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Executive Dashboard\",\"col\":4}},{\"id\":\"ei-lnk-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"ETA E-Invoice Console\",\"col\":4}},{\"id\":\"ei-lnk-2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"ETA E-Receipt Console\",\"col\":4}},{\"id\":\"ei-lnk-3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"International Tax Console\",\"col\":4}},{\"id\":\"ei-lnk-4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"ZATCA Console\",\"col\":4}},{\"id\":\"ei-lnk-5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"USB Signing Agent\",\"col\":4}},{\"id\":\"ei-sp-1\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ei-sec-1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udce4 Submissions</b></span>\",\"col\":12}},{\"id\":\"ei-lnk-6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"E-Invoice Submission\",\"col\":4}},{\"id\":\"ei-lnk-7\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Country Tax Submission Log\",\"col\":4}},{\"id\":\"ei-lnk-8\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"ZATCA Submission Log\",\"col\":4}},{\"id\":\"ei-sp-2\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ei-sec-2\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\u2699\\ufe0f Tax profiles</b></span>\",\"col\":12}},{\"id\":\"ei-lnk-9\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tax Authority Profile\",\"col\":4}},{\"id\":\"ei-lnk-10\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Signing Profile\",\"col\":4}},{\"id\":\"ei-lnk-11\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Country Tax Settings\",\"col\":4}},{\"id\":\"ei-lnk-12\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"ZATCA Company Settings\",\"col\":4}},{\"id\":\"ei-sp-3\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ei-sec-3\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 Reports</b></span>\",\"col\":12}},{\"id\":\"ei-lnk-13\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"E-Invoice Review Queue\",\"col\":4}},{\"id\":\"ei-lnk-14\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"E-Receipt Review Queue\",\"col\":4}},{\"id\":\"ei-sp-4\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ei-sec-4\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83c\\udfe2 Setup</b></span>\",\"col\":12}},{\"id\":\"ei-lnk-15\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Branch (ETA tab)\",\"col\":4}},{\"id\":\"ei-lnk-16\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales Invoice\",\"col\":4}},{\"id\":\"ei-sp-5\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ei-sec-5\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 Module reports \\u00b7 1</b></span>\",\"col\":12}},{\"id\":\"ei-lnk-17\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Country Tax Settings Register\",\"col\":4}},{\"id\":\"ei-lnk-18\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Country Tax Submission Log Register\",\"col\":4}},{\"id\":\"ei-lnk-19\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"E Invoice Submission Register\",\"col\":4}},{\"id\":\"ei-lnk-20\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Omnexa Einvoice Document Summary\",\"col\":4}},{\"id\":\"ei-lnk-21\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Signing Profile Register\",\"col\":4}},{\"id\":\"ei-lnk-22\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tax Authority Profile Register\",\"col\":4}},{\"id\":\"ei-sp-6\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ei-sec-6\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 Module reports \\u00b7 2</b></span>\",\"col\":12}},{\"id\":\"ei-lnk-23\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"ZATCA Company Settings Register\",\"col\":4}},{\"id\":\"ei-lnk-24\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"ZATCA Submission Log Register\",\"col\":4}},{\"id\":\"ei-sp-7\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ei-sec-7\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcb3 ERP masters \\u00b7 1</b></span>\",\"col\":12}},{\"id\":\"ei-lnk-25\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Customer\",\"col\":4}},{\"id\":\"ei-lnk-26\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Supplier\",\"col\":4}},{\"id\":\"ei-lnk-27\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Item\",\"col\":4}},{\"id\":\"ei-lnk-28\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Purchase Invoice\",\"col\":4}},{\"id\":\"ei-lnk-29\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Payment Entry\",\"col\":4}},{\"id\":\"ei-lnk-30\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Journal Entry\",\"col\":4}},{\"id\":\"ei-lnk-31\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"GL Account\",\"col\":4}},{\"id\":\"ei-lnk-32\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Cost Center\",\"col\":4}},{\"id\":\"ei-sp-8\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ei-sec-8\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcb3 ERP masters \\u00b7 2</b></span>\",\"col\":12}},{\"id\":\"ei-lnk-33\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Company\",\"col\":4}},{\"id\":\"ei-lnk-34\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Bank Account\",\"col\":4}},{\"id\":\"ei-lnk-35\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Bank Reconciliation\",\"col\":4}},{\"id\":\"ei-lnk-36\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Bank Statement Import\",\"col\":4}},{\"id\":\"ei-lnk-37\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Budget\",\"col\":4}},{\"id\":\"ei-lnk-38\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"COA Reset Audit Log\",\"col\":4}},{\"id\":\"ei-lnk-39\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"CoA Settings\",\"col\":4}},{\"id\":\"ei-lnk-40\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"COA Template\",\"col\":4}},{\"id\":\"ei-sp-9\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ei-sec-9\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcb3 ERP masters \\u00b7 3</b></span>\",\"col\":12}},{\"id\":\"ei-lnk-41\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Company Partner Legal Setup\",\"col\":4}},{\"id\":\"ei-lnk-42\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"CRM Activity\",\"col\":4}},{\"id\":\"ei-lnk-43\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Currency Exchange Rate\",\"col\":4}},{\"id\":\"ei-sp-10\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ei-sec-10\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 ERP reports</b></span>\",\"col\":12}},{\"id\":\"ei-lnk-44\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"General Ledger\",\"col\":4}},{\"id\":\"ei-lnk-45\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Trial Balance\",\"col\":4}},{\"id\":\"ei-lnk-46\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales Register\",\"col\":4}},{\"id\":\"ei-lnk-47\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Purchase Register\",\"col\":4}},{\"id\":\"ei-lnk-48\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Profit and Loss\",\"col\":4}},{\"id\":\"ei-lnk-49\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Balance Sheet\",\"col\":4}},{\"id\":\"ei-kpi-sp\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ei-kpi-h\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcca KPIs</b></span>\",\"col\":12}},{\"id\":\"ei-nc-0\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"E-Invoice Submissions\",\"col\":4}},{\"id\":\"ei-nc-1\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Tax Profiles\",\"col\":4}},{\"id\":\"ei-nc-2\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Signing Profiles\",\"col\":4}},{\"id\":\"ei-ch-sp\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ei-ch-h\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 Charts</b></span>\",\"col\":12}},{\"id\":\"ei-ch-0\",\"type\":\"chart\",\"data\":{\"chart_name\":\"E-Invoice \\u00b7 E Invoice Submission Trend\",\"col\":4}},{\"id\":\"ei-ch-1\",\"type\":\"chart\",\"data\":{\"chart_name\":\"E-Invoice \\u00b7 E Invoice Submission Vol\",\"col\":4}}]",
+ "creation": "2026-07-20 03:58:34.618445",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "file",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "E-Invoice",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\ud83d\udcca Dashboards & consoles",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Executive Dashboard",
+   "link_count": 0,
+   "link_to": "ei-executive-dashboard",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "ETA E-Invoice Console",
+   "link_count": 0,
+   "link_to": "eta-einvoice-console",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "ETA E-Receipt Console",
+   "link_count": 0,
+   "link_to": "eta-ereceipt-console",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "International Tax Console",
+   "link_count": 0,
+   "link_to": "international-tax-console",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "ZATCA Console",
+   "link_count": 0,
+   "link_to": "zatca-console",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "USB Signing Agent",
+   "link_count": 0,
+   "link_to": "eta-signing-agent",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\ud83d\udce4 Submissions",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "E-Invoice Submission",
+   "link_count": 0,
+   "link_to": "E Invoice Submission",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Country Tax Submission Log",
+   "link_count": 0,
+   "link_to": "Country Tax Submission Log",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "ZATCA Submission Log",
+   "link_count": 0,
+   "link_to": "ZATCA Submission Log",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u2699\ufe0f Tax profiles",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Tax Authority Profile",
+   "link_count": 0,
+   "link_to": "Tax Authority Profile",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Signing Profile",
+   "link_count": 0,
+   "link_to": "Signing Profile",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Country Tax Settings",
+   "link_count": 0,
+   "link_to": "Country Tax Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "ZATCA Company Settings",
+   "link_count": 0,
+   "link_to": "ZATCA Company Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\ud83d\udcc8 Reports",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "E-Invoice Review Queue",
+   "link_count": 0,
+   "link_to": "ETA E-Invoice Review Queue",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "E Invoice Submission",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "E-Receipt Review Queue",
+   "link_count": 0,
+   "link_to": "ETA E-Receipt Review Queue",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "E Invoice Submission",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\ud83c\udfe2 Setup",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Branch (ETA tab)",
+   "link_count": 0,
+   "link_to": "Branch",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Invoice",
+   "link_count": 0,
+   "link_to": "Sales Invoice",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\ud83d\udcc8 Module reports \u00b7 1",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Country Tax Settings Register",
+   "link_count": 0,
+   "link_to": "Country Tax Settings Register",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Country Tax Settings",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Country Tax Submission Log Register",
+   "link_count": 0,
+   "link_to": "Country Tax Submission Log Register",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Country Tax Submission Log",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "E Invoice Submission Register",
+   "link_count": 0,
+   "link_to": "E Invoice Submission Register",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "E Invoice Submission",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Omnexa Einvoice Document Summary",
+   "link_count": 0,
+   "link_to": "Omnexa Einvoice Document Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Country Tax Settings",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Signing Profile Register",
+   "link_count": 0,
+   "link_to": "Signing Profile Register",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Signing Profile",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Tax Authority Profile Register",
+   "link_count": 0,
+   "link_to": "Tax Authority Profile Register",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Tax Authority Profile",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\ud83d\udcc8 Module reports \u00b7 2",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "ZATCA Company Settings Register",
+   "link_count": 0,
+   "link_to": "ZATCA Company Settings Register",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "ZATCA Company Settings",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "ZATCA Submission Log Register",
+   "link_count": 0,
+   "link_to": "ZATCA Submission Log Register",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "ZATCA Submission Log",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\ud83d\udcb3 ERP masters \u00b7 1",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Customer",
+   "link_count": 0,
+   "link_to": "Customer",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Supplier",
+   "link_count": 0,
+   "link_to": "Supplier",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Item",
+   "link_count": 0,
+   "link_to": "Item",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Purchase Invoice",
+   "link_count": 0,
+   "link_to": "Purchase Invoice",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payment Entry",
+   "link_count": 0,
+   "link_to": "Payment Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Journal Entry",
+   "link_count": 0,
+   "link_to": "Journal Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "GL Account",
+   "link_count": 0,
+   "link_to": "GL Account",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cost Center",
+   "link_count": 0,
+   "link_to": "Cost Center",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\ud83d\udcb3 ERP masters \u00b7 2",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Company",
+   "link_count": 0,
+   "link_to": "Company",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Bank Account",
+   "link_count": 0,
+   "link_to": "Bank Account",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Bank Reconciliation",
+   "link_count": 0,
+   "link_to": "Bank Reconciliation",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Bank Statement Import",
+   "link_count": 0,
+   "link_to": "Bank Statement Import",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Budget",
+   "link_count": 0,
+   "link_to": "Budget",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "COA Reset Audit Log",
+   "link_count": 0,
+   "link_to": "COA Reset Audit Log",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "CoA Settings",
+   "link_count": 0,
+   "link_to": "CoA Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "COA Template",
+   "link_count": 0,
+   "link_to": "COA Template",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\ud83d\udcb3 ERP masters \u00b7 3",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Company Partner Legal Setup",
+   "link_count": 0,
+   "link_to": "Company Partner Legal Setup",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "CRM Activity",
+   "link_count": 0,
+   "link_to": "CRM Activity",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Currency Exchange Rate",
+   "link_count": 0,
+   "link_to": "Currency Exchange Rate",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\ud83d\udcc8 ERP reports",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "General Ledger",
+   "link_count": 0,
+   "link_to": "General Ledger",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Journal Entry",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Trial Balance",
+   "link_count": 0,
+   "link_to": "Trial Balance",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Journal Entry",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Sales Register",
+   "link_count": 0,
+   "link_to": "Sales Register",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Sales Invoice",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Purchase Register",
+   "link_count": 0,
+   "link_to": "Purchase Register",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Purchase Invoice",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Profit and Loss",
+   "link_count": 0,
+   "link_to": "Profit and Loss Statement",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Journal Entry",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Balance Sheet",
+   "link_count": 0,
+   "link_to": "Balance Sheet",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Journal Entry",
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-04 23:21:20.754537",
+ "modified_by": "Administrator",
+ "module": "Omnexa Einvoice",
+ "name": "E-Invoice",
+ "number_cards": [
+  {
+   "label": "E-Invoice Submissions",
+   "number_card_name": "E-Invoice Submissions"
+  },
+  {
+   "label": "Tax Profiles",
+   "number_card_name": "Tax Profiles"
+  },
+  {
+   "label": "Signing Profiles",
+   "number_card_name": "Signing Profiles"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "Compliance & Audit",
+ "public": 1,
+ "quick_lists": [],
+ "restrict_to_domain": "",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "Accounts User"
+  }
+ ],
+ "sequence_id": 11.03,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "",
+   "label": "Executive Dashboard",
+   "link_to": "ei-executive-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Green",
+   "doc_view": "",
+   "label": "ETA E-Invoice Console",
+   "link_to": "eta-einvoice-console",
+   "type": "Page"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "",
+   "label": "ETA E-Receipt Console",
+   "link_to": "eta-ereceipt-console",
+   "type": "Page"
+  },
+  {
+   "color": "Red",
+   "doc_view": "",
+   "label": "International Tax Console",
+   "link_to": "international-tax-console",
+   "type": "Page"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "",
+   "label": "ZATCA Console",
+   "link_to": "zatca-console",
+   "type": "Page"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "",
+   "label": "USB Signing Agent",
+   "link_to": "eta-signing-agent",
+   "type": "Page"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "List",
+   "label": "E-Invoice Submission",
+   "link_to": "E Invoice Submission",
+   "type": "DocType"
+  },
+  {
+   "color": "Pink",
+   "doc_view": "List",
+   "label": "Country Tax Submission Log",
+   "link_to": "Country Tax Submission Log",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "List",
+   "label": "ZATCA Submission Log",
+   "link_to": "ZATCA Submission Log",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Tax Authority Profile",
+   "link_to": "Tax Authority Profile",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Signing Profile",
+   "link_to": "Signing Profile",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Country Tax Settings",
+   "link_to": "Country Tax Settings",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "label": "ZATCA Company Settings",
+   "link_to": "ZATCA Company Settings",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "label": "Branch (ETA tab)",
+   "link_to": "Branch",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "label": "Sales Invoice",
+   "link_to": "Sales Invoice",
+   "type": "DocType"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "List",
+   "label": "Customer",
+   "link_to": "Customer",
+   "type": "DocType"
+  },
+  {
+   "color": "Pink",
+   "doc_view": "List",
+   "label": "Supplier",
+   "link_to": "Supplier",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "List",
+   "label": "Item",
+   "link_to": "Item",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Purchase Invoice",
+   "link_to": "Purchase Invoice",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Payment Entry",
+   "link_to": "Payment Entry",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Journal Entry",
+   "link_to": "Journal Entry",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "label": "GL Account",
+   "link_to": "GL Account",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "label": "Cost Center",
+   "link_to": "Cost Center",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "label": "Company",
+   "link_to": "Company",
+   "type": "DocType"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "List",
+   "label": "Bank Account",
+   "link_to": "Bank Account",
+   "type": "DocType"
+  },
+  {
+   "color": "Pink",
+   "doc_view": "List",
+   "label": "Bank Reconciliation",
+   "link_to": "Bank Reconciliation",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "List",
+   "label": "Bank Statement Import",
+   "link_to": "Bank Statement Import",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Budget",
+   "link_to": "Budget",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "COA Reset Audit Log",
+   "link_to": "COA Reset Audit Log",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "CoA Settings",
+   "link_to": "CoA Settings",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "label": "COA Template",
+   "link_to": "COA Template",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "label": "Company Partner Legal Setup",
+   "link_to": "Company Partner Legal Setup",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "label": "CRM Activity",
+   "link_to": "CRM Activity",
+   "type": "DocType"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "List",
+   "label": "Currency Exchange Rate",
+   "link_to": "Currency Exchange Rate",
+   "type": "DocType"
+  },
+  {
+   "color": "Pink",
+   "doc_view": "",
+   "label": "E-Invoice Review Queue",
+   "link_to": "ETA E-Invoice Review Queue",
+   "report_ref_doctype": "E Invoice Submission",
+   "type": "Report"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "",
+   "label": "E-Receipt Review Queue",
+   "link_to": "ETA E-Receipt Review Queue",
+   "report_ref_doctype": "E Invoice Submission",
+   "type": "Report"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "",
+   "label": "Country Tax Settings Register",
+   "link_to": "Country Tax Settings Register",
+   "report_ref_doctype": "Country Tax Settings",
+   "type": "Report"
+  },
+  {
+   "color": "Green",
+   "doc_view": "",
+   "label": "Country Tax Submission Log Register",
+   "link_to": "Country Tax Submission Log Register",
+   "report_ref_doctype": "Country Tax Submission Log",
+   "type": "Report"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "",
+   "label": "E Invoice Submission Register",
+   "link_to": "E Invoice Submission Register",
+   "report_ref_doctype": "E Invoice Submission",
+   "type": "Report"
+  },
+  {
+   "color": "Red",
+   "doc_view": "",
+   "label": "Omnexa Einvoice Document Summary",
+   "link_to": "Omnexa Einvoice Document Summary",
+   "report_ref_doctype": "Country Tax Settings",
+   "type": "Report"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "",
+   "label": "Signing Profile Register",
+   "link_to": "Signing Profile Register",
+   "report_ref_doctype": "Signing Profile",
+   "type": "Report"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "",
+   "label": "Tax Authority Profile Register",
+   "link_to": "Tax Authority Profile Register",
+   "report_ref_doctype": "Tax Authority Profile",
+   "type": "Report"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "",
+   "label": "ZATCA Company Settings Register",
+   "link_to": "ZATCA Company Settings Register",
+   "report_ref_doctype": "ZATCA Company Settings",
+   "type": "Report"
+  },
+  {
+   "color": "Pink",
+   "doc_view": "",
+   "label": "ZATCA Submission Log Register",
+   "link_to": "ZATCA Submission Log Register",
+   "report_ref_doctype": "ZATCA Submission Log",
+   "type": "Report"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "",
+   "label": "General Ledger",
+   "link_to": "General Ledger",
+   "report_ref_doctype": "Journal Entry",
+   "type": "Report"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "",
+   "label": "Trial Balance",
+   "link_to": "Trial Balance",
+   "report_ref_doctype": "Journal Entry",
+   "type": "Report"
+  },
+  {
+   "color": "Green",
+   "doc_view": "",
+   "label": "Sales Register",
+   "link_to": "Sales Register",
+   "report_ref_doctype": "Sales Invoice",
+   "type": "Report"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "",
+   "label": "Purchase Register",
+   "link_to": "Purchase Register",
+   "report_ref_doctype": "Purchase Invoice",
+   "type": "Report"
+  },
+  {
+   "color": "Red",
+   "doc_view": "",
+   "label": "Profit and Loss",
+   "link_to": "Profit and Loss Statement",
+   "report_ref_doctype": "Journal Entry",
+   "type": "Report"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "",
+   "label": "Balance Sheet",
+   "link_to": "Balance Sheet",
+   "report_ref_doctype": "Journal Entry",
+   "type": "Report"
+  }
+ ],
+ "title": "E-Invoice"
+}
