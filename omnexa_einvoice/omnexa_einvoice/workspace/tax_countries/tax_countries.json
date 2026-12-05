@@ -6,12 +6,13 @@
  "docstatus": 0,
  "doctype": "Workspace",
  "hide_custom": 0,
+ "icon": "map",
  "idx": 0,
  "indicator_color": "green",
  "is_hidden": 0,
  "label": "Tax Countries",
  "links": [],
- "modified": "2026-12-04 23:21:16.910036",
+ "modified": "2026-12-05 20:33:48.517372",
  "modified_by": "Administrator",
  "module": "Omnexa Einvoice",
  "name": "Tax Countries",
@@ -21,7 +22,7 @@
  "public": 1,
  "quick_lists": [],
  "roles": [],
- "sequence_id": 11.05,
+ "sequence_id": 12.05,
  "shortcuts": [
   {
    "color": "Cyan",
