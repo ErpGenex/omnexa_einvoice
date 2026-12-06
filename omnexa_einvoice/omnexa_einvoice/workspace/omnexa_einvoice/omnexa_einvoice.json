@@ -22,7 +22,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "icon": "file",
+   "icon": "es-line-filetype",
    "label": "ETA E-Invoice Console",
    "link_count": 0,
    "link_to": "eta-einvoice-console",
@@ -33,7 +33,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "icon": "receipt",
+   "icon": "es-line-payments",
    "label": "ETA E-Receipt Console",
    "link_count": 0,
    "link_to": "eta-ereceipt-console",
@@ -139,9 +139,15 @@
  "quick_lists": [],
  "restrict_to_domain": "",
  "roles": [
-  {"role": "System Manager"},
-  {"role": "Accounts Manager"},
-  {"role": "Accounts User"}
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "Accounts User"
+  }
  ],
  "sequence_id": 8.0,
  "shortcuts": [
@@ -149,7 +155,7 @@
    "color": "Blue",
    "doc_view": "",
    "format": "",
-   "icon": "download",
+   "icon": "es-line-filetype",
    "label": "USB Signing Agent (Windows)",
    "link_to": "eta-signing-agent",
    "stats_filter": "",
@@ -160,7 +166,7 @@
    "color": "Blue",
    "doc_view": "",
    "format": "",
-   "icon": "file",
+   "icon": "es-line-filetype",
    "label": "ETA E-Invoice Console",
    "link_to": "eta-einvoice-console",
    "stats_filter": "",
@@ -171,7 +177,7 @@
    "color": "Blue",
    "doc_view": "",
    "format": "",
-   "icon": "receipt",
+   "icon": "es-line-payments",
    "label": "ETA E-Receipt Console",
    "link_to": "eta-ereceipt-console",
    "stats_filter": "",
@@ -182,7 +188,7 @@
    "color": "Green",
    "doc_view": "",
    "format": "",
-   "icon": "download",
+   "icon": "es-line-filetype",
    "label": "Download Signing Agent ZIP",
    "link_to": "",
    "stats_filter": "",

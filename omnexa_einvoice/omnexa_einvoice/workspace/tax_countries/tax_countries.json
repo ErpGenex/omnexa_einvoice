@@ -27,7 +27,7 @@
   {
    "color": "Cyan",
    "doc_view": "List",
-   "icon": "globe",
+   "icon": "es-line-globe",
    "label": "Country Tax Settings",
    "link_to": "Country Tax Settings",
    "type": "DocType"
@@ -35,7 +35,7 @@
   {
    "color": "Blue",
    "doc_view": "List",
-   "icon": "setting",
+   "icon": "es-line-settings",
    "label": "ZATCA Company Settings",
    "link_to": "ZATCA Company Settings",
    "type": "DocType"
@@ -43,7 +43,7 @@
   {
    "color": "Purple",
    "doc_view": "",
-   "icon": "dashboard",
+   "icon": "es-line-dashboard",
    "label": "ZATCA Console",
    "link_to": "zatca-console",
    "type": "Page"
@@ -51,7 +51,7 @@
   {
    "color": "Orange",
    "doc_view": "",
-   "icon": "globe",
+   "icon": "es-line-globe",
    "label": "International Tax Console",
    "link_to": "international-tax-console",
    "type": "Page"
@@ -59,7 +59,7 @@
   {
    "color": "Green",
    "doc_view": "List",
-   "icon": "list",
+   "icon": "es-line-table-view",
    "label": "Country Tax Submission Log",
    "link_to": "Country Tax Submission Log",
    "type": "DocType"
