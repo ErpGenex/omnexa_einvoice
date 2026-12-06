@@ -13,12 +13,24 @@
  "documentation_url": "https://frappe.io/framework",
  "idx": 0,
  "is_complete": 0,
- "modified": "2026-12-05 20:33:23.250690",
+ "modified": "2026-12-06 15:30:26.533819",
  "modified_by": "Administrator",
  "module": "Omnexa Einvoice",
  "name": "ERPGENEX \u2014 Tax Officer Dashboard",
  "owner": "Administrator",
  "steps": [
+  {
+   "step": "ERPGENEX-WS-tax_officer_dashboard-01-page-einvoice_tax_officer"
+  },
+  {
+   "step": "ERPGENEX-WS-tax_officer_dashboard-02-e_invoice_submission"
+  },
+  {
+   "step": "ERPGENEX-WS-tax_officer_dashboard-03-country_tax_submission_log"
+  },
+  {
+   "step": "ERPGENEX-WS-tax_officer_dashboard-04-zatca_submission_log"
+  },
   {
    "step": "ERPGENEX-WS-tax_officer_dashboard-home"
   }

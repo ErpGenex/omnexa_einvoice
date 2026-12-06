@@ -1,0 +1,21 @@
+{
+ "action": "Go to Page",
+ "action_label": "Open",
+ "creation": "2026-12-05 23:16:27.874366",
+ "description": "Jump to the **Tax Officer Dashboard** page.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-12-06 15:30:26.492037",
+ "modified_by": "Administrator",
+ "name": "ERPGENEX-WS-tax_officer_dashboard-01-page-einvoice_tax_officer",
+ "owner": "Administrator",
+ "path": "einvoice-tax-officer",
+ "show_form_tour": 0,
+ "show_full_form": 0,
+ "title": "Open Tax Officer Dashboard",
+ "validate_action": 1
+}

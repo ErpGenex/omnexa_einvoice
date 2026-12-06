@@ -1,0 +1,23 @@
+{
+ "action": "View Report",
+ "action_label": "Open report",
+ "creation": "2026-12-05 23:16:27.879534",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-12-05 23:16:27.879534",
+ "modified_by": "Administrator",
+ "name": "ERPGENEX-WS-tax_officer_dashboard-02-report-e_invoice_coverage",
+ "owner": "Administrator",
+ "reference_report": "E-Invoice Coverage",
+ "report_description": "Operational follow-up using **E-Invoice Coverage**.",
+ "report_reference_doctype": "Sales Invoice",
+ "report_type": "Script Report",
+ "show_form_tour": 0,
+ "show_full_form": 0,
+ "title": "Open report E-Invoice Coverage",
+ "validate_action": 1
+}
