@@ -18,11 +18,11 @@
  "name": "Tax Countries",
  "number_cards": [],
  "owner": "Administrator",
- "parent_page": "Compliance & Audit",
+ "parent_page": "Settings",
  "public": 1,
  "quick_lists": [],
  "roles": [],
- "sequence_id": 12.05,
+ "sequence_id": 58.0,
  "shortcuts": [
   {
    "color": "Cyan",

@@ -171,13 +171,13 @@
  "quick_lists": [],
  "roles": [
   {
-   "role": "Tax Officer"
+   "role": "System Manager"
   },
   {
-   "role": "System Manager"
+   "role": "Tax Officer"
   }
  ],
- "sequence_id": 1.0,
+ "sequence_id": 79.0,
  "shortcuts": [
   {
    "color": "Blue",
@@ -268,5 +268,6 @@
    "type": "DocType"
   }
  ],
- "title": "Tax Officer Dashboard"
+ "title": "Tax Officer Dashboard",
+ "parent_page": "Admin"
 }
