@@ -2,6 +2,7 @@
 // License: MIT
 
 frappe.pages["zatca-console"].on_page_load = function (wrapper) {
+	const _scopeCo = () => (window.omnexa_core && omnexa_core.view_scope ? omnexa_core.view_scope.get().company : "") || frappe.defaults.get_default("company");
 	frappe.ui.make_app_page({
 		parent: wrapper,
 		title: __("ZATCA Console"),
@@ -67,7 +68,7 @@ frappe.pages["zatca-console"].on_page_load = function (wrapper) {
 				reference_name: $("#zatca-ref").val(),
 				document_type: docType || "tax_invoice",
 				phase,
-				company: $("#zatca-company").val() || frappe.defaults.get_default("company"),
+				company: $("#zatca-company").val() || _scopeCo(),
 			},
 			callback(r) {
 				const data = r.message || r;
@@ -86,6 +87,7 @@ frappe.pages["zatca-console"].on_page_load = function (wrapper) {
 		});
 	}
 
+	if (!_scopeCo() || true) { const sc=_scopeCo(); if (sc && !$("#zatca-company").val()) $("#zatca-company").val(sc); }
 	$("#zatca-run-phase1").on("click", () => runZatca("phase1"));
 	$("#zatca-run-phase2").on("click", () => runZatca("phase2"));
 };

@@ -2,6 +2,7 @@
 // License: MIT
 
 frappe.pages["international-tax-console"].on_page_load = function (wrapper) {
+	const _scopeCo = () => (window.omnexa_core && omnexa_core.view_scope ? omnexa_core.view_scope.get().company : "") || frappe.defaults.get_default("company");
 	frappe.ui.make_app_page({
 		parent: wrapper,
 		title: __("International Tax Console"),
@@ -44,14 +45,14 @@ frappe.pages["international-tax-console"].on_page_load = function (wrapper) {
 			code === "AE"
 				? {
 						reference_name: $("#itc-ref").val(),
-						company: $("#itc-company").val() || frappe.defaults.get_default("company"),
+						company: $("#itc-company").val() || _scopeCo(),
 						phase,
 						sync: phase === "phase2" ? 1 : 0,
 					}
 				: {
 						country_code: code,
 						reference_name: $("#itc-ref").val(),
-						company: $("#itc-company").val() || frappe.defaults.get_default("company"),
+						company: $("#itc-company").val() || _scopeCo(),
 						phase,
 						sync: phase === "phase2" ? 1 : 0,
 					};
@@ -81,6 +82,7 @@ frappe.pages["international-tax-console"].on_page_load = function (wrapper) {
 		});
 	}
 
+	{ const sc=_scopeCo(); if (sc && !$("#itc-company").val()) $("#itc-company").val(sc); }
 	loadCountries();
 	$("#itc-phase1").on("click", () => run("phase1"));
 	$("#itc-phase2").on("click", () => run("phase2"));

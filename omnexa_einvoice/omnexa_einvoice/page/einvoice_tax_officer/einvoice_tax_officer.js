@@ -39,6 +39,7 @@ frappe.pages["einvoice-tax-officer"].on_page_load = function (wrapper) {
 		default: frappe.defaults.get_user_default("Company") || "",
 	});
 	const branch = mkControl("branch", { label: __("Branch"), fieldtype: "Link", options: "Branch" });
+	{ const _sc = window.omnexa_core && omnexa_core.view_scope ? omnexa_core.view_scope.get() : {}; if (_sc.company) { company.set_value(_sc.company); company.df.read_only = 1; company.refresh(); } if (_sc.branch) { branch.set_value(_sc.branch); branch.df.read_only = 1; branch.refresh(); } }
 	const fromDate = mkControl("from_date", { label: __("From Date"), fieldtype: "Date" });
 	const toDate = mkControl("to_date", { label: __("To Date"), fieldtype: "Date" });
 
