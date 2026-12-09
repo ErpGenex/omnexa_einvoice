@@ -44,6 +44,9 @@ from omnexa_einvoice.sales_invoice_eta import (
 
 
 class EInvoiceSubmission(Document):
+
+	def autoname(self):
+		ensure_invoice_name(self, prefix="EINV-", digits=5)
 	def validate(self):
 		if not self.reference_doctype or not self.reference_name:
 			frappe.throw(_("Reference DocType and Reference Name are required."))
@@ -296,6 +299,7 @@ def _recover_ereceipt_from_hub_queue(doc) -> None:
 
 
 from omnexa_einvoice.e_invoice import usb_session as _usb
+from omnexa_accounting.utils.enterprise_codes import ensure_invoice_name
 
 _branch_usb_pin_for_client = _usb.branch_usb_pin
 _client_signing_secrets = _usb.client_signing_secrets
