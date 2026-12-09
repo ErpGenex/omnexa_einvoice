@@ -329,5 +329,6 @@
  "sort_field": "modified",
  "sort_order": "DESC",
  "states": [],
- "track_changes": 1
+ "track_changes": 1,
+ "search_fields": "document_type,authority_uuid,provider_reference,submission_kind"
 }
