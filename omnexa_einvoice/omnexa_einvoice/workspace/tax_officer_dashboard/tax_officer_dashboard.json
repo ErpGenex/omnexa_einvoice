@@ -1,6 +1,6 @@
 {
  "charts": [],
- "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX \\u2014 Tax Officer Dashboard\", \"col\": 12}}, {\"id\": \"tax-officer-title\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Tax Officer Dashboard</b></span><br><span class=\\\"text-muted\\\">E-invoicing coverage, submissions and failures</span>\", \"col\": 12}}, {\"id\": \"tax-officer-sec-0\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Dashboard</b></span>\", \"col\": 12}}, {\"id\": \"tax-officer-sc-1-Tax Officer Dashboar\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Tax Officer Dashboard\", \"col\": 4}}, {\"id\": \"tax-officer-sc-1-E-Invoice Coverage\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"E-Invoice Coverage\", \"col\": 4}}, {\"id\": \"tax-officer-sc-1-Submission Register\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Submission Register\", \"col\": 4}}, {\"id\": \"tax-officer-sec-1\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Operations</b></span>\", \"col\": 12}}, {\"id\": \"tax-officer-sc-2-E-Invoice Submission\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"E-Invoice Submissions\", \"col\": 4}}, {\"id\": \"tax-officer-sc-2-Country Tax Logs\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Country Tax Logs\", \"col\": 4}}, {\"id\": \"tax-officer-sc-2-ZATCA Logs\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"ZATCA Logs\", \"col\": 4}}, {\"id\": \"tax-officer-sec-2\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Invoices</b></span>\", \"col\": 12}}, {\"id\": \"tax-officer-sc-3-Sales Invoices\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sales Invoices\", \"col\": 4}}, {\"id\": \"tax-officer-sc-3-Purchase Invoices\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Purchase Invoices\", \"col\": 4}}, {\"id\": \"tax-officer-sec-3\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Tax Profiles</b></span>\", \"col\": 12}}, {\"id\": \"tax-officer-sc-4-Tax Authority Profil\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Tax Authority Profiles\", \"col\": 4}}, {\"id\": \"tax-officer-sc-4-Country Tax Settings\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Country Tax Settings\", \"col\": 4}}, {\"id\": \"tax-officer-sc-4-Signing Profiles\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Signing Profiles\", \"col\": 4}}]",
+ "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX \\u2014 Tax Officer Dashboard\", \"col\": 12}}, {\"id\": \"tax-officer-dashboard-h\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Tax Officer Dashboard</b></span>\", \"col\": 12}}, {\"id\": \"tax-officer-dashboard-ops\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Operations</b></span>\", \"col\": 12}}, {\"id\": \"tax-officer-dashboard-op0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Tax Officer Dashboard\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-op1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"E-Invoice Submissions\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-op2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Country Tax Logs\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-op3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"ZATCA Logs\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-op4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sales Invoices\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-op5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Purchase Invoices\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-op6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Tax Authority Profiles\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-op7\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Country Tax Settings\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-op8\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Signing Profiles\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-rpt\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Reports</b></span>\", \"col\": 12}}, {\"id\": \"tax-officer-dashboard-rp0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"E-Invoice Coverage\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-rp1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Submission Register\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-rp2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Country Tax Settings Register\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-kpi\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>KPIs</b></span>\", \"col\": 12}}, {\"id\": \"tax-officer-dashboard-nc0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"E-Invoice Submissions\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-nc1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Country Tax Logs\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-nc2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"ZATCA Logs\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-nc3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Tax Authority Profiles\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-nc4\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Country Tax Settings\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-nc5\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Signing Profiles\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-nc6\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Sales Invoices\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-nc7\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Purchase Invoices\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-nc8\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"ZATCA Company Settings\", \"col\": 4}}, {\"id\": \"tax-officer-dashboard-chr\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Charts</b></span>\", \"col\": 12}}]",
  "creation": "2026-12-05 18:47:42.449939",
  "custom_blocks": [],
  "docstatus": 0,
@@ -161,113 +161,161 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-05 20:46:56.403946",
+ "modified": "2026-12-14 08:13:02.428269",
  "modified_by": "Administrator",
  "module": "Omnexa Einvoice",
  "name": "Tax Officer Dashboard",
- "number_cards": [],
+ "number_cards": [
+  {
+   "label": "E-Invoice Submissions",
+   "number_card_name": "E-Invoice Submissions"
+  },
+  {
+   "label": "Country Tax Logs",
+   "number_card_name": "Country Tax Logs"
+  },
+  {
+   "label": "ZATCA Logs",
+   "number_card_name": "ZATCA Logs"
+  },
+  {
+   "label": "Tax Authority Profiles",
+   "number_card_name": "Tax Authority Profiles"
+  },
+  {
+   "label": "Country Tax Settings",
+   "number_card_name": "Country Tax Settings"
+  },
+  {
+   "label": "Signing Profiles",
+   "number_card_name": "Signing Profiles"
+  },
+  {
+   "label": "Sales Invoices",
+   "number_card_name": "Sales invoices"
+  },
+  {
+   "label": "Purchase Invoices",
+   "number_card_name": "Purchase invoices"
+  },
+  {
+   "label": "ZATCA Company Settings",
+   "number_card_name": "ZATCA Company Settings"
+  }
+ ],
  "owner": "Administrator",
+ "parent_page": "Admin",
  "public": 1,
  "quick_lists": [],
  "roles": [
   {
-   "role": "System Manager"
+   "role": "Tax Officer"
   },
   {
-   "role": "Tax Officer"
+   "role": "System Manager"
   }
  ],
- "sequence_id": 79.0,
+ "sequence_id": 68.0,
  "shortcuts": [
   {
-   "color": "Blue",
+   "color": "Cyan",
    "doc_view": "",
+   "icon": "tax",
    "label": "Tax Officer Dashboard",
    "link_to": "einvoice-tax-officer",
-   "report_ref_doctype": "",
    "type": "Page"
   },
   {
    "color": "Blue",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "E-Invoice Submissions",
+   "link_to": "E Invoice Submission",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Country Tax Logs",
+   "link_to": "Country Tax Submission Log",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "ZATCA Logs",
+   "link_to": "ZATCA Submission Log",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Sales Invoices",
+   "link_to": "Sales Invoice",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Purchase Invoices",
+   "link_to": "Purchase Invoice",
+   "type": "DocType"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Tax Authority Profiles",
+   "link_to": "Tax Authority Profile",
+   "type": "DocType"
+  },
+  {
+   "color": "Pink",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Country Tax Settings",
+   "link_to": "Country Tax Settings",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Signing Profiles",
+   "link_to": "Signing Profile",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
    "doc_view": "",
+   "icon": "es-line-reports",
    "label": "E-Invoice Coverage",
    "link_to": "E-Invoice Coverage",
    "report_ref_doctype": "Sales Invoice",
    "type": "Report"
   },
   {
-   "color": "Blue",
+   "color": "Purple",
    "doc_view": "",
+   "icon": "es-line-reports",
    "label": "Submission Register",
    "link_to": "E Invoice Submission Register",
    "report_ref_doctype": "E Invoice Submission",
    "type": "Report"
   },
   {
-   "color": "Blue",
-   "doc_view": "List",
-   "label": "E-Invoice Submissions",
-   "link_to": "E Invoice Submission",
-   "report_ref_doctype": "",
-   "type": "DocType"
-  },
-  {
-   "color": "Blue",
-   "doc_view": "List",
-   "label": "Country Tax Logs",
-   "link_to": "Country Tax Submission Log",
-   "report_ref_doctype": "",
-   "type": "DocType"
-  },
-  {
-   "color": "Blue",
-   "doc_view": "List",
-   "label": "ZATCA Logs",
-   "link_to": "ZATCA Submission Log",
-   "report_ref_doctype": "",
-   "type": "DocType"
-  },
-  {
-   "color": "Blue",
-   "doc_view": "List",
-   "label": "Sales Invoices",
-   "link_to": "Sales Invoice",
-   "report_ref_doctype": "",
-   "type": "DocType"
-  },
-  {
-   "color": "Blue",
-   "doc_view": "List",
-   "label": "Purchase Invoices",
-   "link_to": "Purchase Invoice",
-   "report_ref_doctype": "",
-   "type": "DocType"
-  },
-  {
-   "color": "Blue",
-   "doc_view": "List",
-   "label": "Tax Authority Profiles",
-   "link_to": "Tax Authority Profile",
-   "report_ref_doctype": "",
-   "type": "DocType"
-  },
-  {
-   "color": "Blue",
-   "doc_view": "List",
-   "label": "Country Tax Settings",
-   "link_to": "Country Tax Settings",
-   "report_ref_doctype": "",
-   "type": "DocType"
-  },
-  {
-   "color": "Blue",
-   "doc_view": "List",
-   "label": "Signing Profiles",
-   "link_to": "Signing Profile",
-   "report_ref_doctype": "",
-   "type": "DocType"
+   "color": "Orange",
+   "doc_view": "",
+   "icon": "es-line-reports",
+   "label": "Country Tax Settings Register",
+   "link_to": "Country Tax Settings Register",
+   "report_ref_doctype": "Country Tax Settings",
+   "type": "Report"
   }
  ],
- "title": "Tax Officer Dashboard",
- "parent_page": "Admin"
+ "title": "Tax Officer Dashboard"
 }

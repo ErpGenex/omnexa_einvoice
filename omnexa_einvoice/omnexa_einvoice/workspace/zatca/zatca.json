@@ -1,6 +1,6 @@
 {
  "charts": [],
- "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX \\u2014 ZATCA\", \"col\": 12}}, {\"id\": \"zatca-h1\", \"type\": \"header\", \"data\": {\"text\": \"Saudi ZATCA E-Invoicing\", \"col\": 12}}, {\"id\": \"zatca-s1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"ZATCA Company Settings\", \"col\": 4}}, {\"id\": \"zatca-s2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"ZATCA Submission Log\", \"col\": 4}}, {\"id\": \"zatca-s3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"ZATCA Console\", \"col\": 4}}]",
+ "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX \\u2014 ZATCA\", \"col\": 12}}, {\"id\": \"zatca-h\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>ZATCA</b></span>\", \"col\": 12}}, {\"id\": \"zatca-ops\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Operations</b></span>\", \"col\": 12}}, {\"id\": \"zatca-op0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"ZATCA Company Settings\", \"col\": 4}}, {\"id\": \"zatca-op1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"ZATCA Submission Log\", \"col\": 4}}, {\"id\": \"zatca-op2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"ZATCA Console\", \"col\": 4}}, {\"id\": \"zatca-op3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Country Tax Settings\", \"col\": 4}}, {\"id\": \"zatca-rpt\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Reports</b></span>\", \"col\": 12}}, {\"id\": \"zatca-rp0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Country Tax Settings Register\", \"col\": 4}}, {\"id\": \"zatca-rp1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Country Tax Submission Log Register\", \"col\": 4}}, {\"id\": \"zatca-rp2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"E Invoice Submission Register\", \"col\": 4}}, {\"id\": \"zatca-kpi\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>KPIs</b></span>\", \"col\": 12}}, {\"id\": \"zatca-nc0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"ZATCA Company Settings\", \"col\": 4}}, {\"id\": \"zatca-nc1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"ZATCA Submission Log\", \"col\": 4}}, {\"id\": \"zatca-nc2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Country Tax Settings\", \"col\": 4}}, {\"id\": \"zatca-nc3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Country Tax Submission Log\", \"col\": 4}}, {\"id\": \"zatca-nc4\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"E Invoice Submission\", \"col\": 4}}, {\"id\": \"zatca-nc5\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Signing Profile\", \"col\": 4}}, {\"id\": \"zatca-nc6\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Tax Authority Profile\", \"col\": 4}}, {\"id\": \"zatca-chr\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Charts</b></span>\", \"col\": 12}}]",
  "creation": "2026-07-21 01:25:39.853155",
  "custom_blocks": [],
  "docstatus": 0,
@@ -46,22 +46,51 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-05 20:33:50.533193",
+ "modified": "2026-12-14 08:13:09.463469",
  "modified_by": "Administrator",
  "module": "Omnexa Einvoice",
  "name": "ZATCA",
- "number_cards": [],
+ "number_cards": [
+  {
+   "label": "ZATCA Company Settings",
+   "number_card_name": "ZATCA Company Settings"
+  },
+  {
+   "label": "ZATCA Submission Log",
+   "number_card_name": "ZATCA Submission Log"
+  },
+  {
+   "label": "Country Tax Settings",
+   "number_card_name": "Country Tax Settings"
+  },
+  {
+   "label": "Country Tax Submission Log",
+   "number_card_name": "Country Tax Submission Log"
+  },
+  {
+   "label": "E Invoice Submission",
+   "number_card_name": "E Invoice Submission"
+  },
+  {
+   "label": "Signing Profile",
+   "number_card_name": "Signing Profile"
+  },
+  {
+   "label": "Tax Authority Profile",
+   "number_card_name": "Tax Authority Profile"
+  }
+ ],
  "owner": "Administrator",
  "parent_page": "Admin",
  "public": 1,
  "quick_lists": [],
  "roles": [],
- "sequence_id": 78.0,
+ "sequence_id": 67.0,
  "shortcuts": [
   {
    "color": "Cyan",
    "doc_view": "List",
-   "icon": "es-line-settings",
+   "icon": "es-line-filetype",
    "label": "ZATCA Company Settings",
    "link_to": "ZATCA Company Settings",
    "type": "DocType"
@@ -69,7 +98,7 @@
   {
    "color": "Blue",
    "doc_view": "List",
-   "icon": "es-line-table-view",
+   "icon": "es-line-filetype",
    "label": "ZATCA Submission Log",
    "link_to": "ZATCA Submission Log",
    "type": "DocType"
@@ -77,10 +106,45 @@
   {
    "color": "Purple",
    "doc_view": "",
-   "icon": "es-line-dashboard",
+   "icon": "es-line-filetype",
    "label": "ZATCA Console",
    "link_to": "zatca-console",
    "type": "Page"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Country Tax Settings",
+   "link_to": "Country Tax Settings",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "",
+   "icon": "es-line-reports",
+   "label": "Country Tax Settings Register",
+   "link_to": "Country Tax Settings Register",
+   "report_ref_doctype": "Country Tax Settings",
+   "type": "Report"
+  },
+  {
+   "color": "Red",
+   "doc_view": "",
+   "icon": "es-line-reports",
+   "label": "Country Tax Submission Log Register",
+   "link_to": "Country Tax Submission Log Register",
+   "report_ref_doctype": "Country Tax Submission Log",
+   "type": "Report"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "",
+   "icon": "es-line-reports",
+   "label": "E Invoice Submission Register",
+   "link_to": "E Invoice Submission Register",
+   "report_ref_doctype": "E Invoice Submission",
+   "type": "Report"
   }
  ],
  "title": "ZATCA"
