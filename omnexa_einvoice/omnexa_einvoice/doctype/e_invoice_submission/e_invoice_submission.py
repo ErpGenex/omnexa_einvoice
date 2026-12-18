@@ -597,6 +597,7 @@ def sign_submission(
 	agent_canonical_json: str | None = None,
 ):
 	"""E-Receipt: build ETA JSON. E-Invoice: sign via Branch USB PIN (never prompted)."""
+	frappe.has_permission("E Invoice Submission", "write", throw=True)
 	doc = frappe.get_doc("E Invoice Submission", name)
 	if doc.status not in ("Draft", "Failed", "Queued"):
 		frappe.throw(_("Only Draft/Failed submission can be signed."))
@@ -644,6 +645,7 @@ def send_submission_to_eta(
 	agent_signed_document=None,
 	agent_signed_document_json: str | None = None,
 ):
+	frappe.has_permission("E Invoice Submission", "write", throw=True)
 	doc = frappe.get_doc("E Invoice Submission", name)
 	source = frappe.get_doc(doc.reference_doctype, doc.reference_name)
 	_sync_submission_kind_from_source(doc, source)
