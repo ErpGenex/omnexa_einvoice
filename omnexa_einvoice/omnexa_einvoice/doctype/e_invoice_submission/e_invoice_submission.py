@@ -219,6 +219,7 @@ class EInvoiceSubmission(Document):
 
 @frappe.whitelist()
 def ensure_submission_for_document(doctype: str, docname: str):
+	frappe.has_permission("E Invoice Submission", "create", throw=True)
 	if doctype not in ("Sales Invoice", "POS Invoice", "Purchase Invoice"):
 		frappe.throw(_("Only Sales Invoice, Purchase Invoice and POS Invoice are supported."))
 	if doctype == "POS Invoice" and not frappe.db.exists("DocType", "POS Invoice"):
@@ -732,6 +733,7 @@ def send_submission_to_eta(
 
 @frappe.whitelist()
 def dispatch_submission(name: str):
+	frappe.has_permission("E Invoice Submission", "write", throw=True)
 	doc = frappe.get_doc("E Invoice Submission", name)
 	doc.dispatch_now()
 	return doc.as_dict()
